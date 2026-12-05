@@ -1,1 +1,224 @@
-[]
+[
+ {
+  "is_major": false,
+  "importance": 6,
+  "category": "policy",
+  "headline": "India and UK Work Toward Resolving Bulk Scotch Whisky Import Duty Dispute",
+  "summary": "Finance Minister Nirmala Sitharaman and UK Chancellor discussed the ongoing dispute regarding import duties on Scotch whisky, with India expressing optimism for an early resolution. Sitharaman noted that resolving the matter is in India's interest and that held-up stocks have already been released. She also reiterated confidence in meeting the fiscal deficit target for FY27 and urged domestic companies to pass on tax benefits as salary hikes.",
+  "key_points": [
+   "FM Nirmala Sitharaman discussed the Scotch whisky import dispute with her UK counterpart.",
+   "India hopes for a smooth and quick resolution, noting that held-up bulk stocks have been released.",
+   "The FM expressed confidence in meeting the government's FY27 fiscal deficit target.",
+   "Sitharaman mentioned that inward capital flows have started picking up.",
+   "Indian industry was urged to boost employee salaries following balance-sheet gains from corporate tax cuts."
+  ],
+  "agreed": [],
+  "perspectives": {
+   "right": {
+    "framing": "No coverage from these outlets yet.",
+    "emphasis": []
+   },
+   "centre": {
+    "framing": "Coverage focuses on constructive bilateral trade diplomacy, highlighting the positive forward movement on Scotch imports alongside broader macroeconomic stability markers like fiscal deficit targets.",
+    "emphasis": [
+     "Speedy resolution of trade friction with the UK",
+     "Release of held-up whisky consignments",
+     "Confidence in macroeconomic indicators and fiscal consolidation targets"
+    ]
+   },
+   "left": {
+    "framing": "No coverage from these outlets yet.",
+    "emphasis": []
+   }
+  },
+  "disputed": [],
+  "unverified": [
+   "FM's nudge to industry to raise salaries as tax cuts boost balance sheets (reported solely by BusinessLine).",
+   "FM's remark that inward capital flows have begun (reported solely by Mint).",
+   "Statement that resolving bulk imports is specifically in India's interest and that held-up stocks were released (reported solely by Moneycontrol)."
+  ],
+  "primary_source": "Official press statement or briefing from the Ministry of Finance / Press Information Bureau (PIB)",
+  "why_it_matters": "Scotch whisky import duties have long been a key sticking point in negotiations for the broader India-UK Free Trade Agreement (FTA). Easing these tensions signals regulatory cooperation and could pave the way for smoother cross-border trade. Additionally, government confidence on fiscal targets and foreign inflows indicates underlying macroeconomic stability.",
+  "concept": {
+   "term": "Import Duty (Customs Tariff)",
+   "explain": "An import duty is a tax imposed by a country on goods brought in from abroad. Governments use it to raise revenue and to make imported goods more expensive, which protects local domestic manufacturers from foreign competition. For example, if India levies a 150% duty on foreign liquor, a bottle costing ₹1,000 to import ends up costing at least ₹2,500 before retail margins, making domestic alternatives more attractive to consumers."
+  },
+  "for_you": {
+   "money": "If tariffs on Scotch whisky are lowered or streamlined, retail prices of imported spirits could moderate over time, though it has no direct immediate impact on your daily savings or bank FDs.",
+   "career": "In investment banking, trade duty cuts directly impact the Alcoholic Beverages (alcobev) sector by reshaping unit economics, import margins, and valuations for distributors, premium bottlers, and multinational giants looking at Indian joint ventures or acquisitions.",
+   "talking_point": "Resolving the Scotch whisky tariff standoff removes a major friction point in the India-UK FTA talks, which could accelerate broader bilateral investment flows."
+  },
+  "watch_next": "Formal policy announcements from the Central Board of Indirect Taxes and Customs (CBIC) regarding revised duty structures or clearance terms for bulk spirits.",
+  "id": "ea1b68f1cc",
+  "created": 1796499436,
+  "provider": "Gemini",
+  "core": [
+   "dispute",
+   "import",
+   "issue",
+   "resolution",
+   "resolve",
+   "scotch",
+   "sitharaman",
+   "soon"
+  ],
+  "outlets": 6,
+  "sources": [
+   {
+    "source": "Financial Express",
+    "lean": "centre",
+    "title": "Sitharaman, UK Chancellor discuss UK scotch import issue",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdjBkaTdDb2dRWURWdWFveV9uMktHWnF5QlVYS0dMRXNCay1VbUc4RVZHaDRCUDlnYTZYQ3dlR2lFckgtQUJuQ1d0dVlYcDB2YXVybHllSnR6eUltaW5ZQktkVVAzQ0x2T1lCMkludV95LXJXT2FTdXpDbzREN3Z1NXNSUFhTX25OODMyWXo4aXpMcTB1bU9FNnFoRjZ0Y1VITlVNdWZfSERmVHNaQnB2NXhR0gG4AUFVX3lxTFBRVHZXUlBTeVFMNkJka0FyWlRGNXl2NFpOcHdPOXRjVnhfaU1mMURRLVBrbDZNM0ZlYTlzWW45SU5jdzlJYXhGQW5ndkxod3ZHaXdJMF9LVWxKbEdWcll6NGJJUlZ1XzQxV051TWdycGFlRnZmQXViYnYwUzlsdGtUbzctZDZKMlhsV2dpUll2RjljMnRmZ0dLTVJtOEZDWF9MZjVCSExwMlk3UkYzNnJJaV9uZDhwR1I?oc=5"
+   },
+   {
+    "source": "Mint",
+    "lean": "centre",
+    "title": "FM Sitharaman expects early resolution of Scotch whisky duty dispute with the UK",
+    "link": "https://www.livemint.com/news/india/fm-sitharaman-expects-early-resolution-of-scotch-whisky-duty-dispute-with-the-uk-11796484073926.html"
+   },
+   {
+    "source": "BusinessLine",
+    "lean": "centre",
+    "title": "FM to nudge industry on salary hikes as tax cuts boost balance sheets",
+    "link": "https://www.thehindubusinessline.com/economy/fm-to-nudge-industry-on-salary-hikes-says-fiscal-deficit-target-will-be-met/article71781143.ece"
+   },
+   {
+    "source": "Business Standard",
+    "lean": "centre",
+    "title": "Looking to resolve Scotch import issue with UK smoothly, soon: FM",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMllLcjRzRGxUSzBDOUJ0a29Xd2RPNmxtMmNVN095RDY5MTdtVGZlbFJid2lVOXRkcnJSWWhnUVA2bl9PX0hDRXgtUkR5NkV4SDBGVXhJLXFRSTlVdzY3S05qQTI0eFh6YnR3RXRzTmhfdThqRnR6dy1MbmJnUHAzZnhieVVDRmdwVlJsTnJsWEM0SlVHZzFIcmN3MW1DZDVkdFVvNF9HTkJLbTU4RzQzbjE3cFBGQUdDbUs4WG9KOWozZUZSTXRwTVhR0gHPAUFVX3lxTE1OOEJITmZfVWEwN1NPcWJCZG41VEc3alRrLWFlU1QtN2lxYTE2NjVxcG85U0hmQlhfUFZMRlBMWFlXZTd0RjhoNHFFaVE1U25yU0JiX2JtODVYNGhwRmVtUjZCZ2d0RFRFNHVPM05fUHBIOHhNeURHbmZjTHhFWEZlTWZacFJHUVphMHM3Z1ZwbENmQ2tLdE9YNGpHdHFGYkdPS0tpZnB0R0Q0T3k2M2xLLUJvMUJXU29ZT2xjRWQwMFdaTktnclBQQ2FoN1ROYw?oc=5"
+   },
+   {
+    "source": "Moneycontrol",
+    "lean": "centre",
+    "title": "Resolution of bulk Scotch import dispute in India's interest, stocks held up released: FM Sitharaman",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMzBOMnFvOVlKLUZkT3ZIN1piYTZ6ZHM5czFLVDZrWlZVdjU0UDJKWGN1TmxIVzA5WEJtckREOXh2VXM0V1pPMktfRm8wX3Y2RzN1c01mRno4VkRMV2xvbFRCWHlJdkc0b2dIQXh4R1lGTHg1WlVxeUQ2U1EyS2pmSGNhTXEzWjJYUk56TVNLRjVTUlFkNmhjZDIydFdtVmhKWEpMX0dTNDVQR09CRVZEeGZRakMtVkVrc1dVNkcwa24zRkFEQ2hkcVBxLW01Z2dJWTRoRjB2UdIB3AFBVV95cUxOWENlQnZSNmg4UVI2d3B0U1c1M3V3X3hoMTBzU3pSM25TOGlZVW1wQ1J1MWFFNFhKcGV1cllLZEZrRF9qSmhNYWg5SXZGNlZRS3o2WUJBb2g0b09USlR5eEFSbDkzYjRoQmxBZUFwY2cwUkdvX2pta3hjSGZMUzdNMkhYQmp5NFRvMkpvQldlLXc2N2JIVm0xemxLTUhDNnRWQkJlZUd1YlFXV19mQUNSellMY1dCdnl2R0podHYxQ21PQ2U3Y0VkY0pJSDlaVlBvT0RyeTdfc2ctQUxC?oc=5"
+   },
+   {
+    "source": "Economic Times",
+    "lean": "centre",
+    "title": "'India hopes to resolve Scotch issue with UK soon'",
+    "link": "https://economictimes.indiatimes.com/industry/cons-products/liquor/india-hopes-to-resolve-bulk-scotch-import-issue-with-uk-soon-finance-minister-sitharaman/articleshow/136482097.cms"
+   }
+  ]
+ },
+ {
+  "is_major": true,
+  "importance": 7,
+  "category": "politics",
+  "headline": "President Approves Winter Session of Parliament from December 21 to 30 Amid Opposition Objections",
+  "summary": "President Droupadi Murmu has approved summoning both Houses of Parliament for the Winter Session, scheduled to run from December 21 to December 30. Opposition parties, including Congress and CPI, have voiced objections regarding the short duration, session timing around Christmas, and the potential introduction of a foreign funding bill.",
+  "key_points": [
+   "President Droupadi Murmu approved summoning both Houses of Parliament for the Winter Session.",
+   "The session is scheduled to run from December 21 to December 30, with a three-day break from December 25 to 27 for Christmas.",
+   "Opposition parties, including Congress and CPI, have objected to the brevity of the session and its scheduling around Christmas.",
+   "Congress leader KC Venugopal urged Lok Sabha Speaker Om Birla not to table a foreign funding bill and asked for December 24 to be a non-sitting day.",
+   "The government is expected to present the first batch of supplementary demands for grants for 2026-27."
+  ],
+  "agreed": [
+   "The Winter Session is scheduled to take place in late December, running from December 21 to December 30.",
+   "President Droupadi Murmu approved the summoning of both Houses of Parliament."
+  ],
+  "perspectives": {
+   "right": {
+    "framing": "Focuses on official constitutional procedure, highlighting the President's formal approval summoning Parliament.",
+    "emphasis": [
+     "Presidential approval of the session",
+     "Official commencement of the legislative process"
+    ]
+   },
+   "centre": {
+    "framing": "Highlights pushback from opposition parties regarding the session's short duration, timing over the Christmas holiday, and controversial legislative agenda items.",
+    "emphasis": [
+     "CPI and Congress objections to the scheduling",
+     "Demands to make December 24 a holiday",
+     "Calls to withhold the tabling of a foreign funding bill"
+    ]
+   },
+   "left": {
+    "framing": "Emphasizes the specific dates, the structured three-day Christmas break, and government business such as supplementary demands for grants.",
+    "emphasis": [
+     "The December 21–30 timeline and Christmas break",
+     "Supplementary demands for grants for 2026-27"
+    ]
+   }
+  },
+  "disputed": [
+   "Whether the session length is adequate and appropriately timed given the Christmas holidays",
+   "Whether a foreign funding bill should be tabled during this session"
+  ],
+  "unverified": [
+   "The tabling of a foreign funding bill (reported only by NDTV)",
+   "Government seeking approval for supplementary demands for grants (reported only by The Hindu)"
+  ],
+  "primary_source": "Presidential notification / Parliamentary Affairs Ministry bulletin on summoning the session",
+  "why_it_matters": "A compressed parliamentary session limits the time available for legislative debate and democratic scrutiny on important bills. For financial analysts, parliamentary sessions are critical as they pass key financial approvals, such as supplementary demands for grants, which dictate government spending priorities.",
+  "concept": {
+   "term": "Supplementary Demands for Grants",
+   "explain": "When the government prepares its annual budget, it estimates how much money each ministry will need. However, unexpected expenses can emerge during the year that exceed these initial budget estimates. In such cases, the government must return to Parliament to seek formal approval for additional funds, known as supplementary demands for grants. Think of it like a college club receiving an initial annual allowance, but needing special approval from the college council later in the term to fund an unplanned workshop."
+  },
+  "for_you": null,
+  "watch_next": "The formal release of the legislative agenda to see if the foreign funding bill is listed, and any government response to requests for a December 24 holiday.",
+  "id": "504c87f8ed",
+  "created": 1796499353,
+  "provider": "Gemini",
+  "core": [
+   "2026",
+   "december",
+   "parliament",
+   "session",
+   "winter"
+  ],
+  "outlets": 8,
+  "sources": [
+   {
+    "source": "RBI",
+    "lean": "official",
+    "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series VIII due on December 07, 2026",
+    "link": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64127"
+   },
+   {
+    "source": "The Hindu",
+    "lean": "left",
+    "title": "Parliament Winter Session from December 21 to 30, includes three-day Christmas break",
+    "link": "https://www.thehindu.com/news/national/parliament-winter-session-from-december-21-to-30-christmas-holiday-to-be-taken-care-of-rijiju/article71780084.ece"
+   },
+   {
+    "source": "The Quint",
+    "lean": "left",
+    "title": "Parliament Winter Session Scheduled For 21–30 December 2026",
+    "link": "https://www.thequint.com/news/breaking-news/parliament-winter-session-dates-duration-christmas-holiday-considered"
+   },
+   {
+    "source": "ThePrint",
+    "lean": "centre",
+    "title": "CPI urges Centre to reschedule Parliament session over Christmas",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVdsUFEtQUJac20zazF5bDc0Q1Nyc1Fhd1doNGRqOW16TDBQTktuZW9yY04yZV91M3ZrMmtqODl4REVKYVNuYy1HalVwNHd0ZFp1d25pQ0M0RGxIc0NpcFZhaktvdDdGX2JWUmh2OW9xaW04TVRWSEJ6elMtMHdkZW1CbUhEYnpCSDN6OU5CQVdkWGFJMEJ2VTdNa2VnM0xv0gGmAUFVX3lxTE90Rzd0bTI4WXNXYWZwUTQ5ZG5uU1lGZFlOWVZhX1B5RDN5b3AwVzd6Nkl4WUFqYUxQNkNqb21Va0s0OU4xYUNHVlRGUGJWdlV5MXIwZWZwRDdkYWg3c2xOaHJqWnZlUDZKbHRpN2ZrSzJQdXkwSS16SkU3SVdCek96d3ZqN19ULWhVeE9Ybk9mVmxUM2J0MVdMNXR1c1RpckhvdTBjV3c?oc=5"
+   },
+   {
+    "source": "BusinessLine",
+    "lean": "centre",
+    "title": "Who Am I? December 6, 2026",
+    "link": "https://www.thehindubusinessline.com/portfolio/stock-fundamental-analysis-india/who-am-i-december-6-2026/article71778302.ece"
+   },
+   {
+    "source": "NDTV",
+    "lean": "centre",
+    "title": "Don't Table Foreign Funding Bill In Winter Session: KC Venugopal To Om Birla",
+    "link": "https://www.ndtv.com/india-news/dont-table-foreign-funding-bill-in-winter-session-kc-venugopal-to-om-birla-12422843#publisher=newsstand"
+   },
+   {
+    "source": "India Today",
+    "lean": "centre",
+    "title": "Congress objects to shortest winter session and timing of parliamentary sittings",
+    "link": "https://www.indiatoday.in/india/video/congress-raises-concerns-over-shortest-winter-session-and-bill-introduction-ytvd-3054864-2026-12-05?utm_source=rss"
+   },
+   {
+    "source": "Republic",
+    "lean": "right",
+    "title": "President Droupadi Murmu Approves Summoning Both Houses of Parliament for Winter Session",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSS1Fc0xmUHAyWWxYS1FSWmhaOEV4WkpDdndMeUNmX0haYUFqNUlwZExRNEx3Z1lxeGdKY21LUXpZWjUxUEJKZVVnNzZHRi12TVhVeHVRMlZvYkNFVmlhNnMzQmxvNkc3dy1feWMwRUZQb1c5OVo0QTFZeVA2czNzWWwwNllZVTBvV09ULUFqYWlaUVRIT2wyLTNYSDl4R0hoZS0zVmVKTEhsbDVKZXlzZGZ1dlBLcUdBenFONFBDNDdwYlBFQmloOEVuRmQ0TmRMN1pjX3VGTVFmd9IB3wFBVV95cUxPempaSEVtaE9YeUtkMkR4WHlTNzdnWGozUFlEU2ZsdVhIUXEtLUxMQVBHZWlYam9oUzlTMVhmTDJZSHItQ0diWG9LSEJGMzVLYlRBNUkxN29DQnRVUW1Yd1BjdEZWZmRfNFVldkYtRUVsdGpKM0VWUjlFOGlINHFSYlVJQ1c0S2NtTFFuS0I0eXlhbG9mdS1Bd1p5ZTU0V2UwLUdlX2xRdU81eV9DR0FFUGVWS3JTY2dhNzl0RFdGbkZPUjBjeGpNU00tdDFndG5rcWdEWEw1ZWo3T2gtY3dR?oc=5"
+   }
+  ]
+ }
+]
