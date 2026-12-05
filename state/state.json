@@ -1,1 +1,30 @@
-{"initialised": false, "seen": []}
+{
+ "initialised": true,
+ "seen": [
+  {
+   "core": [
+    "2026",
+    "december",
+    "parliament",
+    "session",
+    "winter"
+   ],
+   "ts": 1796497750
+  },
+  {
+   "core": [
+    "dispute",
+    "import",
+    "issue",
+    "resolution",
+    "resolve",
+    "scotch",
+    "sitharaman",
+    "soon"
+   ],
+   "ts": 1796497750
+  }
+ ],
+ "ai_day": "2026-12-06",
+ "ai_calls": 2
+}
